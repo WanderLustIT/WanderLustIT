@@ -38,3 +38,11 @@
 ![Mealie](https://img.shields.io/badge/Mealie-E7A45B?style=for-the-badge)
 ![DokuWiki](https://img.shields.io/badge/DokuWiki-008000?style=for-the-badge)
 ![Homarr](https://img.shields.io/badge/Homarr-6366F1?style=for-the-badge)
+
+
+### Technologies & Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,debian,ansible,git,github,bash,powershell&perline=7&theme=dark" />
+</p>
+
